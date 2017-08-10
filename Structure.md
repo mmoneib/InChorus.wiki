@@ -38,5 +38,5 @@ Libraries referenced by InChorus and which are not part of it. References are ad
 Official starters are preset libraries for a particular technology as managed by the official release of Spring Boot.
 
 #### spring-boot-starter-web
-
+#### spring-boot-starter-data-jpa
 #### spring-boot-starter-test
