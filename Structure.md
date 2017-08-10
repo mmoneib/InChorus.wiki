@@ -40,3 +40,16 @@ Official starters are preset libraries for a particular technology as managed by
 #### spring-boot-starter-web
 #### spring-boot-starter-data-jpa
 #### spring-boot-starter-test
+
+# Entities
+## Project
+* **ID:** Unique ID for the project.
+* **Title:** Title of the project. This is unique per owner.
+* **Description:** Description of the project to be displayed as a summary.
+* **Content:** HTML page of the project.
+* **Start Date:** The expected start date or the day the first associated artifact is started.
+* **End Date:** The expected end date or the day the last associated artifact is started.
+* **Status:** One of those specified in the list of project statuses.
+* **Category:** One of those specified in the global list of categories.
+* **Creation Time:** Metadata specifying the timestamp for the creation of the project on the tool.
+* **Modification Time:** Metadata specifying the timestamp for the latest modification of the project on the tool.
